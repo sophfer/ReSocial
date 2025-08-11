@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ReSocial - Simplifique seu marketing</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="ReSocial.css" />
+</head>
+<body>
+    <header>
+        <img src="logo2.png" alt="Logo ReSocial" class="logo" />
+        <button class="menu-toggle" aria-label="Abrir menu">
+            <i class="fas fa-bars"></i>
+        </button>
+        <nav class="nav-menu">
+            <a href="#sobre">Sobre</a>
+            <a href="#funcionalidades">Funcionalidades</a>
+            <a href="#testes">Testes</a>
+            <a href="#contato">Contato</a>
+            <a href="https://www.instagram.com/resocial__" target="_blank"><i class="fab fa-instagram"></i></a>
+        </nav>
+    </header>
+
+    <!-- restante do conteúdo permanece igual -->
+    <section class="hero">
+        <h1>Simplifique seu marketing, amplifique seu negócio</h1>
+        <p>O ReSocial é a solução definitiva para pequenas empresas aumentarem seu alcance e engajamento.</p>
+        <a href="https://www.figma.com/proto/35mOiofVQPS2HYFGHFAYtE/Untitled?node-id=70-519" target="_blank" class="btn">Testar agora</a>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre o ReSocial</h2>
+        <p>Pequenas empresas enfrentam grandes desafios para atrair clientes e aumentar suas vendas. Um dos principais fatores é a falta de uma gestão eficiente das redes sociais, o que compromete a divulgação e o alcance do negócio. Pensando nisso, estamos desenvolvendo o ReSocial, o aplicativo que vai revolucionar a vida de empreendedores, ajudando-os a impulsionar sua marca e conquistar novos clientes.</p>
+    </section>
+
+    <section id="funcionalidades">
+        <h2>Funcionalidades</h2>
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Agendamento de Postagens</h3>
+                <p>Programe conteúdos com horários otimizados para seu público.</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-chart-line"></i>
+                <h3>Análise de Engajamento</h3>
+                <p>Veja métricas detalhadas sobre o desempenho das suas publicações.</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-gamepad"></i>
+                <h3>Gamificação</h3>
+                <p>Motive-se com conquistas e recompensas no uso do app.</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-lightbulb"></i>
+                <h3>Sugestões Inteligentes</h3>
+                <p>Receba dicas baseadas em dados para melhorar sua estratégia.</p>
+            </div>
+        </div>
+    </section>
+
+<!-- Seção Equipe -->
+<section id="equipe">
+    <h2>Nossa Equipe</h2>
+    <div class="team-container">
+        <div class="team-member">
+            <img src="ana_foto.png" alt="Ana Clara">
+            <h3>Ana Clara</h3>
+            <p class="cargo">CEO - 16 anos</p>
+            <p class="legenda">Visionária e dedicada a criar soluções inovadoras.</p>
+        </div>
+        <div class="team-member">
+            <img src="catarina_foto.png" alt="Catarina">
+            <h3>Catarina</h3>
+            <p class="cargo">Programadora - 17 anos</p>
+            <p class="legenda">Apaixonada por programação e resolução de problemas.</p>
+        </div>
+        <div class="team-member">
+            <img src="kaio_foto.png" alt="Kaio Fellipe">
+            <h3>Kaio Fellipe</h3>
+            <p class="cargo">Designer - 16 anos</p>
+            <p class="legenda">Criativo, atento aos detalhes e especialista em design.</p>
+        </div>
+        <div class="team-member">
+            <img src="sophia_foto.png" alt="Sophia">
+            <h3>Sophia</h3>
+            <p class="cargo">Marketing - 16 anos</p>
+            <p class="legenda">Comunicativa e sempre buscando novas estratégias de marketing.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <p>Quer saber mais ou testar o ReSocial? Envie uma mensagem para nossa equipe.</p>
+        <a href="https://www.instagram.com/resocial__" target="_blank" class="btn"><i class="fab fa-instagram"></i> Instagram</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 ReSocial. Todos os direitos reservados.</p>
+        <a href="https://www.instagram.com/resocial__" target="_blank"><i class="fab fa-instagram"></i></a>
+    </footer>
+
+    <script>
+      const menuToggle = document.querySelector('.menu-toggle');
+      const navMenu = document.querySelector('.nav-menu');
+
+      menuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+      });
+    </script>
+</body>
+</html>
